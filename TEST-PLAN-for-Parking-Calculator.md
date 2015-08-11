@@ -74,9 +74,9 @@ The following Resource table identifies the staffing, skills and responsibilitie
   </tr>
   <tr>
     <td>Ralitsa Buyuklieva</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Usage of Bug tracking systems and Issue tracking systems; Excellent knowledge about web applications and web services; Familiar with HTML technologies</td>
+    <td>Automation experience (Selenium, Java);</td>
+    <td>Writing SRS documents, Defining test plans, Creating and Executing manual and automated test cases; Analyzing test results</td>
   </tr>
   <tr>
     <td>Petyr Ignatov</td>
