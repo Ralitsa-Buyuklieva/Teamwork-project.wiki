@@ -243,11 +243,14 @@ associate the appropriate test data to each planned test.
 Note:  Sub-heading can be used to further describe test data requirements 
 when the requirements for test data creation are complex or lengthy. >
 
+All the requirement data will be specified in each respective Test.
+
 ### Test Case Development Strategy
 <Define the strategy used to develop test cases for the planned testing.  
 Identify how each test case is tied to a functional requirement.  
 To ensure all functional requirements are tested, build a table containing the headings “Functional Requirements ID”, 
 “Test Case ID”, “Test Case Description” and “Test Case Priority”. >
+Test Cases and Test Results information will be available in the <a href="https://github.com/Ralitsa-Buyuklieva/Teamwork-project/blob/master/Test-Cases_Parking_Calculator.xlsx">Test-Cases_Parking_Calculator</a>
 
 ### Testing Environment
 <Identify the testing environment required for each test phase or type defined by the test plan.  
