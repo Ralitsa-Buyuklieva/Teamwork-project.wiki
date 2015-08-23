@@ -22,7 +22,7 @@ The Parking Calculator is completed and already available for public use on the 
 ### Testing Assumptions/ Constraints
 <This section identifies internal or external items or activities that could adversely impact the testing effort. >
 
-<strong>1 :</strong> The feature will be available only via the WEB site of Gerald R.Ford International Airport (<a href="http://www.grr.org/ParkCalc.php">http://www.grr.org/ParkCalc.php</a>).<br></br>
+<strong>1 :</strong> The feature will be available only via the WEB site of Gerald R.Ford International Airport (<a href="http://www.grr.org/parking-calculator.php">http://www.grr.org/ParkCalc.php</a>).<br></br>
 <strong>2 :</strong> The calculations from the parking calculator may vary from the original price for the parking service, depending from the exact time of departure and arrival. This will be clearly stated with introduction of the feature.
 
 ### Risks
